@@ -1080,3 +1080,130 @@ a { color: inherit; text-decoration: none; }
   .link-row:nth-child(odd) { border-right: 1px solid var(--border); }
   .link-row:nth-last-child(-n+2) { border-bottom: none; }
 }
+
+/* Featured projects and product film */
+.featured-projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+
+.project-feature .card-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 30px;
+}
+
+.project-feature-status {
+  color: var(--accent);
+  margin-bottom: 22px;
+  font-size: 0.62rem;
+}
+
+.project-feature .card-title-group {
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.project-feature .card-icon--rounded {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.project-feature .card-title { font-size: 1.02rem; }
+.project-feature .card-desc { flex: 1; margin-bottom: 20px; }
+
+.project-feature-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  border-top: 1px solid var(--border);
+  margin-top: 24px;
+  padding-top: 20px;
+}
+
+.project-feature-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.project-feature-links .card-link { color: var(--text-muted); }
+.project-feature-links .card-link:hover { color: var(--accent); }
+.project-feature-primary:hover { text-decoration: underline; text-underline-offset: 4px; }
+.project-other-label { margin: 28px 0 12px; }
+
+.proj-film {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 320px);
+  gap: 60px;
+  align-items: center;
+  padding: 36px 48px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.proj-film-kicker { color: var(--accent); display: block; margin-bottom: 12px; }
+
+.proj-film h2, .proj-download-band h2 {
+  font-size: clamp(1.2rem, 2.6vw, 1.8rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  max-width: 24ch;
+  margin-bottom: 16px;
+}
+
+.proj-film-copy p, .proj-download-band p {
+  font-size: 0.8rem;
+  line-height: 1.85;
+  color: var(--text-muted);
+  max-width: 48ch;
+}
+
+.proj-film-detail { display: block; margin-top: 22px; }
+
+.proj-film-video {
+  display: block;
+  justify-self: center;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  border-radius: 16px;
+  background: #103b2d;
+}
+
+.proj-download-band {
+  margin-top: 56px;
+  padding: 28px 32px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+}
+
+.proj-download-band h2 { margin-bottom: 8px; }
+.proj-download-links { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.proj-social-link { font-size: 0.69rem; color: var(--accent); }
+.proj-social-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 760px) {
+  .featured-projects { grid-template-columns: 1fr; }
+  .project-feature .card-inner { padding: 24px; }
+  .proj-film { grid-template-columns: 1fr; gap: 28px; padding: 28px 22px; }
+  .proj-download-band { flex-direction: column; align-items: flex-start; padding: 24px; gap: 24px; }
+}
