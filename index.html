@@ -21,8 +21,8 @@
     <nav class="topbar">
       <a href="#" class="topbar-brand mono">Cam Frederick</a>
       <div class="topbar-links">
-        <a href="#work" class="topbar-link mono">Work</a>
         <a href="#projects" class="topbar-link mono">Projects</a>
+        <a href="#work" class="topbar-link mono">Work</a>
         <a href="#blog" class="topbar-link mono">Blog</a>
         <a href="#links" class="topbar-link mono">Links</a>
       </div>
@@ -31,8 +31,8 @@
       </button>
     </nav>
     <div class="mobile-nav" id="mobileNav" aria-hidden="true">
-      <a href="#work" class="mobile-nav-link mono">Work</a>
       <a href="#projects" class="mobile-nav-link mono">Projects</a>
+      <a href="#work" class="mobile-nav-link mono">Work</a>
       <a href="#blog" class="mobile-nav-link mono">Blog</a>
       <a href="#links" class="mobile-nav-link mono">Links</a>
     </div>
@@ -70,7 +70,91 @@
         <img src="assets/profile.jpg" alt="Cam Frederick" class="profile-photo animate" style="--delay: 0.1s" />
       </header>
 
-      <section class="section animate" id="work" style="--delay: 0.52s">
+      <section class="section animate" id="projects" style="--delay: 0.52s">
+        <div class="section-header">
+          <span class="mono section-label">Featured projects</span>
+        </div>
+        <div class="featured-projects">
+          <article class="card project-feature">
+            <div class="card-accent" aria-hidden="true"></div>
+            <div class="card-inner">
+              <div class="project-feature-status mono">On the App Store · 2.0</div>
+              <div class="card-title-group">
+                <img src="assets/touchline-icon.png" alt="TouchLine icon" class="card-icon card-icon--rounded" />
+                <div>
+                  <h2 class="card-title">TouchLine: Tactics Board</h2>
+                  <span class="card-role mono">Solo Developer</span>
+                </div>
+              </div>
+              <p class="card-desc">Built for soccer coaches, from the training ground to match day. Draw and animate set plays, manage squads, plan substitutions, track playing time, and share match reports.</p>
+              <div class="card-tags">
+                <span class="tag">iOS</span>
+                <span class="tag">iPadOS</span>
+                <span class="tag">SwiftUI</span>
+                <span class="tag">SwiftData</span>
+              </div>
+              <div class="project-feature-links">
+                <a href="/touchline/" class="project-feature-primary" aria-label="Explore TouchLine">Explore TouchLine <span aria-hidden="true">↗</span></a>
+                <a href="https://apps.apple.com/app/apple-store/id6762153584?pt=127262596&amp;ct=Website&amp;mt=8" target="_blank" rel="noopener" class="card-link" aria-label="TouchLine on the App Store">App Store ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="card project-feature">
+            <div class="card-accent" aria-hidden="true"></div>
+            <div class="card-inner">
+              <div class="project-feature-status mono">On the App Store</div>
+              <div class="card-title-group">
+                <img src="assets/studenthustle-icon.jpg" alt="Student Hustle icon" class="card-icon card-icon--rounded" />
+                <div>
+                  <h2 class="card-title">Student Hustle</h2>
+                  <span class="card-role mono">Founding Engineer</span>
+                </div>
+              </div>
+              <p class="card-desc">Connects high school students with local families for age-appropriate jobs, all within their school community. Think tutoring, babysitting, and yard work.</p>
+              <div class="card-tags">
+                <span class="tag">iOS</span>
+                <span class="tag">SwiftUI</span>
+                <span class="tag">Firebase</span>
+              </div>
+              <div class="project-feature-links">
+                <a href="https://studenthustle.app" target="_blank" rel="noopener" class="project-feature-primary" aria-label="Explore Student Hustle">Explore Student Hustle <span aria-hidden="true">↗</span></a>
+                <a href="https://apps.apple.com/us/app/student-hustle/id6626762318" target="_blank" rel="noopener" class="card-link" aria-label="Student Hustle on the App Store">App Store ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="project-other-label mono">Other projects</div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-accent" aria-hidden="true"></div>
+            <div class="card-inner">
+              <div class="card-top">
+                <div class="card-title-group">
+                  <img src="assets/melrose-financial-icon.png" alt="Melrose Financial icon" class="card-icon card-icon--rounded" />
+                  <div>
+                    <h2 class="card-title">Melrose Financial</h2>
+                    <span class="card-role mono">Personal Project</span>
+                  </div>
+                </div>
+                <div class="card-links">
+                  <a href="/melrose-financial/" class="card-link">Site ↗</a>
+                </div>
+              </div>
+              <p class="card-desc">
+                A personal finance app for households — budgets, spending tracking, connected bank accounts, and net worth, all in one place. Built for personal use only. Screenshots use demo data.
+              </p>
+              <div class="card-tags">
+                <span class="tag">iOS</span>
+                <span class="tag">macOS</span>
+                <span class="tag">SwiftUI</span>
+                <span class="tag">Swift Charts</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section animate" id="work" style="--delay: 0.66s">
         <div class="section-header">
           <span class="mono section-label">Work</span>
         </div>
@@ -100,95 +184,6 @@
                 <span class="tag">SwiftUI</span>
                 <span class="tag">Enterprise</span>
                 <span class="tag">Aviation</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section animate" id="projects" style="--delay: 0.66s">
-        <div class="section-header">
-          <span class="mono section-label">Projects</span>
-        </div>
-        <div class="cards">
-          <article class="card">
-            <div class="card-accent" aria-hidden="true"></div>
-            <div class="card-inner">
-              <div class="card-top">
-                <div class="card-title-group">
-                  <img src="assets/studenthustle-icon.jpg" alt="Student Hustle icon" class="card-icon card-icon--rounded" />
-                  <div>
-                    <h2 class="card-title">Student Hustle</h2>
-                    <span class="card-role mono">Founding Engineer</span>
-                  </div>
-                </div>
-                <div class="card-links">
-                  <a href="https://studenthustle.app" target="_blank" rel="noopener" class="card-link">Site ↗</a>
-                  <a href="https://apps.apple.com/us/app/student-hustle/id6626762318" target="_blank" rel="noopener" class="card-link">App Store ↗</a>
-                </div>
-              </div>
-              <p class="card-desc">
-                A school-community app connecting high school students with local families for age-appropriate jobs like tutoring, babysitting, and yard work.
-              </p>
-              <div class="card-tags">
-                <span class="tag">iOS</span>
-                <span class="tag">SwiftUI</span>
-                <span class="tag">Firebase</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-accent" aria-hidden="true"></div>
-            <div class="card-inner">
-              <div class="card-top">
-                <div class="card-title-group">
-                  <img src="assets/touchline-icon.png" alt="TouchLine icon" class="card-icon card-icon--rounded" />
-                  <div>
-                    <h2 class="card-title">TouchLine: Tactics Board</h2>
-                    <span class="card-role mono">Solo Developer</span>
-                  </div>
-                </div>
-                <div class="card-links">
-                  <a href="/touchline/" class="card-link">Site ↗</a>
-                  <a href="https://apps.apple.com/app/apple-store/id6762153584?pt=127262596&amp;ct=Website&amp;mt=8" target="_blank" rel="noopener" class="card-link">App Store ↗</a>
-                </div>
-              </div>
-              <p class="card-desc">
-                A soccer coach’s toolkit for tactics, set plays, squads, and match day. Version 2.0 adds live match management, planned substitutions, playing time, and shareable match reports on iPhone and iPad.
-              </p>
-              <div class="card-tags">
-                <span class="tag">iOS</span>
-                <span class="tag">iPadOS</span>
-                <span class="tag">SwiftUI</span>
-                <span class="tag">SwiftData</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-accent" aria-hidden="true"></div>
-            <div class="card-inner">
-              <div class="card-top">
-                <div class="card-title-group">
-                  <img src="assets/melrose-financial-icon.png" alt="Melrose Financial icon" class="card-icon card-icon--rounded" />
-                  <div>
-                    <h2 class="card-title">Melrose Financial</h2>
-                    <span class="card-role mono">Personal Project</span>
-                  </div>
-                </div>
-                <div class="card-links">
-                  <a href="/melrose-financial/" class="card-link">Site ↗</a>
-                </div>
-              </div>
-              <p class="card-desc">
-                A personal finance app for households — budgets, spending tracking, connected bank accounts, and net worth, all in one place. Built for personal use only. Screenshots use demo data.
-              </p>
-              <div class="card-tags">
-                <span class="tag">iOS</span>
-                <span class="tag">macOS</span>
-                <span class="tag">SwiftUI</span>
-                <span class="tag">Swift Charts</span>
               </div>
             </div>
           </article>
