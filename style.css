@@ -716,7 +716,8 @@ a { color: inherit; text-decoration: none; }
 
 .proj-shot:hover { background: #fdfcfa; }
 
-.proj-shot img {
+.proj-shot img,
+.proj-shot video {
   width: 100%;
   max-width: 232px;
   display: block;
@@ -965,7 +966,7 @@ a { color: inherit; text-decoration: none; }
   .proj-gallery,
   .proj-gallery--2 { grid-template-columns: 1fr; }
   .proj-shot { padding: 28px 24px; }
-  .proj-shot img { max-width: 220px; }
+  .proj-shot img, .proj-shot video { max-width: 220px; }
   .proj-entry { grid-template-columns: 40px 1fr; gap: 14px; }
   .proj-entry-body { grid-template-columns: 1fr; gap: 7px; }
   .proj-close { grid-template-columns: 1fr; gap: 36px; }
@@ -1206,4 +1207,33 @@ a { color: inherit; text-decoration: none; }
   .project-feature .card-inner { padding: 24px; }
   .proj-film { grid-template-columns: 1fr; gap: 28px; padding: 28px 22px; }
   .proj-download-band { flex-direction: column; align-items: flex-start; padding: 24px; gap: 24px; }
+}
+
+/* TouchLine feature demos: quiet, inline animation matching the phone stills. */
+.proj-shot video {
+  aspect-ratio: 540 / 1174;
+  height: auto;
+  object-fit: cover;
+}
+
+.proj-demo-toggle {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 7px 10px;
+  margin: 4px 0 -8px;
+  color: var(--text-muted);
+  font: 500 0.65rem var(--font-mono);
+  cursor: pointer;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.proj-demo-toggle:hover { color: var(--accent); }
+.proj-demo-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.proj-demo-toggle[hidden] { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .proj--touchline .animate { opacity: 1; animation: none; transform: none; }
+  .proj--touchline .proj-shot { transition: none; }
 }

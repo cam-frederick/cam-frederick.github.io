@@ -5,7 +5,7 @@ description: The soccer coach’s toolkit for tactics, set plays, squads, and ma
 image: /assets/touchline/touchline-2-og.jpg
 ---
 
-<main class="container proj">
+<main class="container proj proj--touchline">
 
   <div class="proj-top animate" style="--delay: 0.05s">
     <a href="/#projects" class="mono back-link">← Projects</a>
@@ -38,7 +38,75 @@ image: /assets/touchline/touchline-2-og.jpg
     </figure>
   </section>
 
-  <section class="proj-section animate" style="--delay: 0.18s" aria-labelledby="touchline-film-title">
+  <section class="proj-section animate" style="--delay: 0.18s" aria-label="New in TouchLine 2.0">
+    <div class="proj-section-label"><span class="mono">New in 2.0 · Match Day</span></div>
+    <p class="proj-tagline">Who needs more minutes? Who’s coming off next? Keep your lineup, bench, score and clock together so you can make the next call from the sideline.</p>
+    <div class="proj-gallery">
+      <figure class="proj-shot">
+        <video class="proj-demo" width="540" height="1174" muted loop playsinline preload="none"
+          poster="/assets/touchline/demo-subs.jpg" data-src="/assets/touchline/demo-subs.mp4"
+          aria-label="A planned substitution window is staged and two players are swapped on the match board.">
+          <img src="/assets/touchline/demo-subs.jpg" alt="A planned substitution window is staged and two players are swapped on the match board." loading="lazy" />
+        </video>
+        <figcaption class="proj-shot-cap">
+          <span class="proj-shot-fig">01 · Plan substitutions</span>
+          <p class="proj-shot-desc">Set game-time or halftime windows and reminders. Confirm changes when they happen.</p>
+          <button type="button" class="proj-demo-toggle" data-demo-label="substitution" hidden>Play demo</button>
+        </figcaption>
+      </figure>
+      <figure class="proj-shot">
+        <img src="/assets/touchline/touchline-iphone-playing-time.jpg" alt="Playing time by player, showing total minutes and current window" loading="lazy" />
+        <figcaption class="proj-shot-cap">
+          <span class="proj-shot-fig">02 · Track every minute</span>
+          <p class="proj-shot-desc">See total playing time, each current window, and progress against a target.</p>
+        </figcaption>
+      </figure>
+      <figure class="proj-shot">
+        <video class="proj-demo" width="540" height="1174" muted loop playsinline preload="none"
+          poster="/assets/touchline/demo-report.jpg" data-src="/assets/touchline/demo-report.mp4"
+          aria-label="The completed match report is reviewed and opened for sharing.">
+          <img src="/assets/touchline/demo-report.jpg" alt="The completed match report is reviewed and opened for sharing." loading="lazy" />
+        </video>
+        <figcaption class="proj-shot-cap">
+          <span class="proj-shot-fig">03 · Share the result</span>
+          <p class="proj-shot-desc">Review the final score and events. Share a match report with or without player names and substitutions.</p>
+          <button type="button" class="proj-demo-toggle" data-demo-label="match report" hidden>Play demo</button>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="proj-section animate" style="--delay: 0.28s">
+    <div class="proj-section-label"><span class="mono">On the training ground</span></div>
+    <div class="proj-gallery proj-gallery--2">
+      <figure class="proj-shot">
+        <video class="proj-demo" width="540" height="1174" muted loop playsinline preload="none"
+          poster="/assets/touchline/demo-draw.jpg" data-src="/assets/touchline/demo-draw.mp4"
+          aria-label="Runs and passes appear on the corner-kick tactics board.">
+          <img src="/assets/touchline/demo-draw.jpg" alt="Runs and passes appear on the corner-kick tactics board." loading="lazy" />
+        </video>
+        <figcaption class="proj-shot-cap">
+          <span class="proj-shot-fig">04 · Draw it up</span>
+          <p class="proj-shot-desc">Map out runs and passes directly on the pitch.</p>
+          <button type="button" class="proj-demo-toggle" data-demo-label="tactics drawing" hidden>Play demo</button>
+        </figcaption>
+      </figure>
+      <figure class="proj-shot">
+        <video class="proj-demo" width="540" height="1174" muted loop playsinline preload="none"
+          poster="/assets/touchline/demo-play.jpg" data-src="/assets/touchline/demo-play.mp4"
+          aria-label="Players and the ball move through an animated corner-kick sequence.">
+          <img src="/assets/touchline/demo-play.jpg" alt="Players and the ball move through an animated corner-kick sequence." loading="lazy" />
+        </video>
+        <figcaption class="proj-shot-cap">
+          <span class="proj-shot-fig">05 · Show it in motion</span>
+          <p class="proj-shot-desc">Animate the sequence and play it back for your squad.</p>
+          <button type="button" class="proj-demo-toggle" data-demo-label="set play" hidden>Play demo</button>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="proj-section animate" style="--delay: 0.31s" aria-labelledby="touchline-film-title">
     <div class="proj-section-label"><span class="mono">The 30-second tour</span></div>
     <div class="proj-film">
       <div class="proj-film-copy">
@@ -51,54 +119,6 @@ image: /assets/touchline/touchline-2-og.jpg
         <source src="/assets/touchline/touchline-intro.mp4" type="video/mp4" />
         Your browser does not support video. <a href="/assets/touchline/touchline-intro.mp4">Watch the TouchLine 2.0 launch video.</a>
       </video>
-    </div>
-  </section>
-
-  <section class="proj-section animate" style="--delay: 0.22s" aria-label="New in TouchLine 2.0">
-    <div class="proj-section-label"><span class="mono">New in 2.0 · Match Day</span></div>
-    <p class="proj-tagline">Who needs more minutes? Who’s coming off next? Keep your lineup, bench, score and clock together so you can make the next call from the sideline.</p>
-    <div class="proj-gallery">
-      <figure class="proj-shot">
-        <img src="/assets/touchline/touchline-iphone-planned-subs.jpg" alt="Planned substitution windows with players going off and coming on" loading="lazy" />
-        <figcaption class="proj-shot-cap">
-          <span class="proj-shot-fig">01 · Plan substitutions</span>
-          <p class="proj-shot-desc">Set game-time or halftime windows and reminders. Confirm changes when they happen.</p>
-        </figcaption>
-      </figure>
-      <figure class="proj-shot">
-        <img src="/assets/touchline/touchline-iphone-playing-time.jpg" alt="Playing time by player, showing total minutes and current window" loading="lazy" />
-        <figcaption class="proj-shot-cap">
-          <span class="proj-shot-fig">02 · Track every minute</span>
-          <p class="proj-shot-desc">See total playing time, each current window, and progress against a target.</p>
-        </figcaption>
-      </figure>
-      <figure class="proj-shot">
-        <img src="/assets/touchline/touchline-iphone-match-report.jpg" alt="Share Match Report preview showing final score and match events with player names hidden" loading="lazy" />
-        <figcaption class="proj-shot-cap">
-          <span class="proj-shot-fig">03 · Share the result</span>
-          <p class="proj-shot-desc">Review the final score and events. Share a match report with or without player names and substitutions.</p>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="proj-section animate" style="--delay: 0.28s">
-    <div class="proj-section-label"><span class="mono">On the training ground</span></div>
-    <div class="proj-gallery proj-gallery--2">
-      <figure class="proj-shot">
-        <img src="/assets/touchline/touchline-iphone-tactics-2.jpg" alt="Drawn runs and passes over the tactics board in TouchLine 2.0" loading="lazy" />
-        <figcaption class="proj-shot-cap">
-          <span class="proj-shot-fig">04 · Draw it up</span>
-          <p class="proj-shot-desc">Map out runs and passes directly on the pitch.</p>
-        </figcaption>
-      </figure>
-      <figure class="proj-shot">
-        <img src="/assets/touchline/touchline-iphone-plays-2.jpg" alt="An animated set play with a keyframe timeline in TouchLine 2.0" loading="lazy" />
-        <figcaption class="proj-shot-cap">
-          <span class="proj-shot-fig">05 · Show it in motion</span>
-          <p class="proj-shot-desc">Animate the sequence and play it back for your squad.</p>
-        </figcaption>
-      </figure>
     </div>
   </section>
 
@@ -186,3 +206,4 @@ image: /assets/touchline/touchline-2-og.jpg
   </div>
 
 </main>
+<script src="/assets/touchline/feature-demos.js" defer></script>
