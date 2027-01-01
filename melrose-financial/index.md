@@ -101,7 +101,7 @@ description: A private household finance app for annual budgeting, linked accoun
         <span class="proj-num">06</span>
         <div class="proj-entry-body">
           <h3 class="proj-entry-label">Melrose Wrapped</h3>
-          <p class="proj-entry-desc">Revisit the year with a personal recap of spending, savings, budget performance, and recorded trends. Missing data stays distinct from zero.</p>
+          <p class="proj-entry-desc">Revisit the year with a personal recap of spending, savings, budget performance, and recorded trends.</p>
         </div>
       </div>
       <div class="proj-entry">
