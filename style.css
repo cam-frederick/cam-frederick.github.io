@@ -1139,6 +1139,7 @@ a { color: inherit; text-decoration: none; }
   line-height: 1.5;
 }
 
+.project-feature-links--with-social .project-feature-primary { flex-basis: 100%; }
 .project-feature-links .card-link { color: var(--text-muted); }
 .project-feature-links .card-link:hover { color: var(--accent); }
 .project-feature-primary:hover { text-decoration: underline; text-underline-offset: 4px; }
