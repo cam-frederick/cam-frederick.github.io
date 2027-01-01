@@ -80,7 +80,7 @@ description: A private household finance app for annual budgeting, linked accoun
         <span class="proj-num">03</span>
         <div class="proj-entry-body">
           <h3 class="proj-entry-label">Accounts</h3>
-          <p class="proj-entry-desc">Link eligible bank accounts through SimpleFIN and track other assets and liabilities manually. See combined balances by category, or filter between linked and manual accounts.</p>
+          <p class="proj-entry-desc">View linked financial accounts alongside manually tracked assets and liabilities. See combined balances by category, or filter between linked and manual accounts.</p>
         </div>
       </div>
       <div class="proj-entry">
@@ -123,7 +123,7 @@ description: A private household finance app for annual budgeting, linked accoun
     <div>
       <h2>Engineering</h2>
       <p>Built for iPhone and iPad using SwiftUI, Swift Charts and WidgetKit. A shared budget-calculation model powers the dashboard, category progress, and widgets, so a monthly override means the same thing wherever it appears.</p>
-      <p>Firebase Auth and Firestore manage the shared household session and financial records. Cloud Functions handle SimpleFIN aggregation server-side, keeping bank connection credentials out of the app. Data-backed views separate loading failures from genuinely empty results.</p>
+      <p>Shared household syncing keeps our budgets and financial records in step across devices. Data-backed views separate loading failures from genuinely empty results.</p>
     </div>
   </section>
 
