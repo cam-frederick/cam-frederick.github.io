@@ -118,7 +118,7 @@ description: A private household finance app for annual budgeting, linked accoun
     <div>
       <h2>About</h2>
       <p>Melrose Financial is a personal project I built for my wife and me. After years of juggling spreadsheets and disconnected finance tools, I made a single app to replace all of it.</p>
-      <p>The goal is not another generic budgeting tool. It is a single household view that connects what we plan to spend, what we actually spend, and what we own and owe. It is not an App Store product; it is just ours.</p>
+      <p>The goal is not another generic budgeting tool. It is a single household view that connects what we plan to spend, what we actually spend, and what we own and owe. It is not an App Store product; it is just ours. 🙃</p>
     </div>
     <div>
       <h2>Engineering</h2>
