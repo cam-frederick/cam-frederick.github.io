@@ -87,7 +87,7 @@ description: A private household finance app for annual budgeting, linked accoun
         <span class="proj-num">04</span>
         <div class="proj-entry-body">
           <h3 class="proj-entry-label">Transactions</h3>
-          <p class="proj-entry-desc">Import transactions, categorize them in bulk, or split a purchase across categories. Search and filter across accounts to reconcile the budget against what actually happened.</p>
+          <p class="proj-entry-desc">Transactions from linked accounts sync automatically. Categorize spending in bulk, split purchases across categories, and search or filter across accounts to see where your money goes.</p>
         </div>
       </div>
       <div class="proj-entry">
