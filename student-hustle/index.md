@@ -105,8 +105,8 @@ description: The iPhone app connecting high school students with work opportunit
     </div>
     <div>
       <h2>Engineering</h2>
-      <p>The native SwiftUI app uses role-specific navigation and reusable MVVM components, with Firebase Auth, Cloud Firestore, and Cloud Functions powering accounts, job matching, and notifications. StoreKit handles the adult subscription.</p>
-      <p>The job lifecycle is especially interesting: filters determine who should receive an offer, and a transactional acceptance flow coordinates the open job and confirmed assignment. Synthetic fixtures, simulator tests, and local backend verification support development without relying on real users' records.</p>
+      <p>The native iPhone app is built around distinct student and adult experiences, reusable components, and a cloud-backed architecture. One of the most interesting engineering challenges is the job lifecycle, from posting an opportunity to confirming the work.</p>
+      <p>Fictional test data and automated verification help us exercise these workflows without relying on real users' records.</p>
     </div>
   </section>
 
