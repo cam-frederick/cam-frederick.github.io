@@ -23,7 +23,7 @@ image: /assets/touchline/touchline-2-og.jpg
         <div class="proj-ledger-row"><dt class="proj-ledger-key">Platforms</dt><dd class="proj-ledger-val">iPhone · iPad</dd></div>
         <div class="proj-ledger-row"><dt class="proj-ledger-key">Built with</dt><dd class="proj-ledger-val">SwiftUI · SwiftData</dd></div>
         <div class="proj-ledger-row"><dt class="proj-ledger-key">Category</dt><dd class="proj-ledger-val">Sports · Coaching</dd></div>
-        <div class="proj-ledger-row"><dt class="proj-ledger-key">Price</dt><dd class="proj-ledger-val">Free · TouchLine Pro</dd></div>
+        <div class="proj-ledger-row"><dt class="proj-ledger-key">Price</dt><dd class="proj-ledger-val">Free to start · Pro $2.99/mo or $24.99/yr (US)</dd></div>
       </dl>
       <div class="proj-cta">
         <a href="https://apps.apple.com/app/apple-store/id6762153584?pt=127262596&amp;ct=Website&amp;mt=8" class="proj-appstore" target="_blank" rel="noopener">
